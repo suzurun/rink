@@ -16,7 +16,7 @@ export const PROPERTY_CATEGORIES: PropertyCategoryDefinition[] = [
   { type: '自社投資物件', color: '#6366F1', mediumOptions: ['自社投資物件'] },
   { type: '自社土地', color: '#92400E', mediumOptions: ['リンク', 'RBS'] },
   { type: '仲介物件', color: '#EC4899', mediumOptions: ['仲介物件'] },
-  { type: '施行中', color: '#0EA5E9', mediumOptions: ['施行中'] },
+  { type: '施工中', color: '#0EA5E9', mediumOptions: ['施工中'] },
   { type: '仕掛け中', color: '#84CC16', mediumOptions: ['仕掛け中'] },
 ];
 
